@@ -16,6 +16,7 @@
 # include <stdarg.h>
 
 int	ft_printf(const char *format, ...);
+int	printformatting(char c, va_list *ptr);
 int	ft_putchar(int c);
 int	ft_putnbr(long ln);
 int	ft_putstr(char *str);
